@@ -1,0 +1,34 @@
+[
+  {
+    "id": "p1",
+    "title": "The Garden Keeper",
+    "category": "Character illustration",
+    "description": "A little guardian of forgotten gardens.",
+    "image": "assets/images/art-placeholder.svg",
+    "featured": true
+  },
+  {
+    "id": "p2",
+    "title": "Moonlit Familiar",
+    "category": "Creature design",
+    "description": "An unusual companion beneath a violet sky.",
+    "image": "assets/images/art-placeholder.svg",
+    "featured": true
+  },
+  {
+    "id": "p3",
+    "title": "A Study in Bloom",
+    "category": "Personal work",
+    "description": "Color, texture, and ornamental details.",
+    "image": "assets/images/art-placeholder.svg",
+    "featured": true
+  },
+  {
+    "id": "p4",
+    "title": "The Wanderer",
+    "category": "Character portrait",
+    "description": "A character portrait study.",
+    "image": "assets/images/art-placeholder.svg",
+    "featured": true
+  }
+]

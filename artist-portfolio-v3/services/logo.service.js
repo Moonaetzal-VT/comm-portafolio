@@ -1,0 +1,1 @@
+import {getJson} from './api.js';export const LogoService={async get(){const config=await getJson('site-config.json');return config.logo;}};

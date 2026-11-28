@@ -1,0 +1,38 @@
+[
+  {
+    "id": "headshot",
+    "name": "Headshot",
+    "description": "Portrait from shoulders up, with a simple decorative background.",
+    "price": 15,
+    "currency": "USD",
+    "image": "assets/images/art-placeholder.svg",
+    "active": true
+  },
+  {
+    "id": "half-body",
+    "name": "Half Body",
+    "description": "Character illustration from the waist up, with expressive posing.",
+    "price": 25,
+    "currency": "USD",
+    "image": "assets/images/art-placeholder.svg",
+    "active": true
+  },
+  {
+    "id": "full-body",
+    "name": "Full Body",
+    "description": "A complete character illustration with room for costume details.",
+    "price": 40,
+    "currency": "USD",
+    "image": "assets/images/art-placeholder.svg",
+    "active": true
+  },
+  {
+    "id": "character-sheet",
+    "name": "Character Sheet",
+    "description": "A character presentation with additional details and expressions.",
+    "price": 55,
+    "currency": "USD",
+    "image": "assets/images/art-placeholder.svg",
+    "active": true
+  }
+]

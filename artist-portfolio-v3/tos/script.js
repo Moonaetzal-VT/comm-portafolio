@@ -1,0 +1,1 @@
+import {mountHeader,mountFooter} from '../components/layout.js';mountHeader('tos');mountFooter();

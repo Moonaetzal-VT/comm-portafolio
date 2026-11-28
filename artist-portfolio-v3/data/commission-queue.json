@@ -1,0 +1,42 @@
+[
+  {
+    "id": "001",
+    "alias": "Sample Client A",
+    "type": "Half Body",
+    "status": "welcome",
+    "public": true,
+    "updated": "2026-11-20"
+  },
+  {
+    "id": "002",
+    "alias": "Sample Client B",
+    "type": "Headshot",
+    "status": "awaiting-payment",
+    "public": true,
+    "updated": "2026-11-21"
+  },
+  {
+    "id": "003",
+    "alias": "Sample Client C",
+    "type": "Full Body",
+    "status": "paid",
+    "public": true,
+    "updated": "2026-11-22"
+  },
+  {
+    "id": "004",
+    "alias": "Sample Client D",
+    "type": "Character Sheet",
+    "status": "in-progress",
+    "public": true,
+    "updated": "2026-11-23"
+  },
+  {
+    "id": "005",
+    "alias": "Sample Client E",
+    "type": "Headshot",
+    "status": "completed",
+    "public": true,
+    "updated": "2026-11-24"
+  }
+]
