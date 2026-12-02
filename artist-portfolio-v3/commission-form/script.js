@@ -1,1 +1,59 @@
-import {mountHeader,mountFooter} from '../components/layout.js';import {getJson} from '../services/api.js';mountHeader('form');mountFooter();const services=await getJson('services.json');const select=document.querySelector('#service');services.filter(s=>s.active).forEach(s=>select.add(new Option(`${s.name} · from $${s.price} ${s.currency}`,s.id)));const selected=new URLSearchParams(location.search).get('service');if(selected)select.value=selected;const files=document.querySelector('#references'),preview=document.querySelector('#preview');files.addEventListener('change',()=>{preview.replaceChildren();[...files.files].forEach(f=>{const img=document.createElement('img');img.src=URL.createObjectURL(f);img.alt=f.name;img.style='width:76px;height:76px;object-fit:cover;display:inline-block;margin:6px 6px 0 0';preview.append(img)})});document.querySelector('#commission-form').addEventListener('submit',e=>{e.preventDefault();const form=e.currentTarget;if(!form.reportValidity())return;const payload=Object.fromEntries(new FormData(form).entries());delete payload.references;payload.referenceNames=[...files.files].map(f=>f.name);payload.createdAt=new Date().toISOString();const list=JSON.parse(localStorage.getItem('demo-commission-requests')||'[]');list.push({...payload,id:`DEMO-${Date.now()}`,status:'welcome'});localStorage.setItem('demo-commission-requests',JSON.stringify(list));const status=document.querySelector('#form-status');status.textContent='Demo saved in this browser only. No email or server submission has taken place.';status.classList.remove('hidden');form.reset();preview.replaceChildren()});
+import { mountHeader, mountFooter } from '../components/layout.js';
+import { getJson } from '../services/api.js';
+import { sendContactForm, Web3FormsError } from '../services/web3forms.service.js';
+
+mountHeader('form');
+mountFooter();
+
+const services = await getJson('services.json');
+const select = document.querySelector('#service');
+services.filter(service => service.active).forEach(service => {
+  select.add(new Option(`${service.name} · from $${service.price} ${service.currency}`, service.id));
+});
+
+const selected = new URLSearchParams(location.search).get('service');
+if (selected) select.value = selected;
+
+const form = document.querySelector('#commission-form');
+const status = document.querySelector('#form-status');
+const submitButton = document.querySelector('#submit-button');
+
+function showStatus(message, type = 'error') {
+  status.textContent = message;
+  status.dataset.type = type;
+  status.classList.remove('hidden');
+}
+
+function resetCaptcha() {
+  // Web3Forms' hCaptcha client script exposes hcaptcha when the widget is ready.
+  if (window.hcaptcha && typeof window.hcaptcha.reset === 'function') {
+    window.hcaptcha.reset();
+  }
+}
+
+form.addEventListener('submit', async event => {
+  event.preventDefault();
+  status.classList.add('hidden');
+
+  if (!form.reportValidity()) return;
+
+  submitButton.disabled = true;
+  submitButton.textContent = 'Sending…';
+
+  try {
+    await sendContactForm(form);
+    showStatus('Thank you! Your commission request has been sent successfully. I will contact you by email.', 'success');
+    form.reset();
+    if (selected) select.value = selected;
+    resetCaptcha();
+  } catch (error) {
+    const message = error instanceof Web3FormsError
+      ? error.message
+      : 'Something went wrong while sending your request. Please try again.';
+    showStatus(message, 'error');
+    resetCaptcha();
+  } finally {
+    submitButton.disabled = false;
+    submitButton.textContent = 'Send commission request ↗';
+  }
+});

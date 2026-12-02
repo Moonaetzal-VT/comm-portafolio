@@ -6,7 +6,8 @@
     "price": 15,
     "currency": "USD",
     "image": "assets/images/art-placeholder.svg",
-    "active": true
+    "active": true,
+    "includes": "One character portrait from the shoulders up; simple decorative background."
   },
   {
     "id": "half-body",
@@ -15,7 +16,8 @@
     "price": 25,
     "currency": "USD",
     "image": "assets/images/art-placeholder.svg",
-    "active": true
+    "active": true,
+    "includes": "One character illustrated from the waist up; expressive pose."
   },
   {
     "id": "full-body",
@@ -24,7 +26,8 @@
     "price": 40,
     "currency": "USD",
     "image": "assets/images/art-placeholder.svg",
-    "active": true
+    "active": true,
+    "includes": "One full-body character illustration with costume details."
   },
   {
     "id": "character-sheet",
@@ -33,6 +36,7 @@
     "price": 55,
     "currency": "USD",
     "image": "assets/images/art-placeholder.svg",
-    "active": true
+    "active": true,
+    "includes": "Character presentation with additional details and expressions."
   }
 ]
