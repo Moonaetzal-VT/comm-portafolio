@@ -19,9 +19,12 @@ export async function sendContactForm(form) {
 
   // Honeypot: silently reject automated submissions that fill the hidden field.
   const honeypot = form.elements.namedItem('botcheck');
-  if (honeypot?.checked || (honeypot?.value && String(honeypot.value).trim())) {
-    throw new Web3FormsError('The submission could not be validated.', 'SPAM_DETECTED');
-  }
+  if (honeypot?.checked === true) {
+  throw new Web3FormsError(
+    'The submission could not be validated.',
+    'SPAM_DETECTED'
+  );
+}
 
   // hCaptcha must be completed before sending.
   const captchaResponse = form.querySelector('textarea[name="h-captcha-response"]')?.value;
