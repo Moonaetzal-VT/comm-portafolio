@@ -1,34 +1,34 @@
 [
   {
     "id": "p1",
-    "title": "The Garden Keeper",
+    "title": "The Dealer",
     "category": "Character illustration",
-    "description": "A little guardian of forgotten gardens.",
-    "image": "assets/images/art-placeholder.svg",
+    "description": "The House always wins.",
+    "image": "assets/images/Big Q_New.png",
     "featured": true
   },
   {
     "id": "p2",
-    "title": "Moonlit Familiar",
+    "title": "The Phantom Triple Crown",
     "category": "Creature design",
-    "description": "An unusual companion beneath a violet sky.",
-    "image": "assets/images/art-placeholder.svg",
+    "description": "Faster than light.",
+    "image": "assets/images/Tachyon.png",
     "featured": true
   },
   {
     "id": "p3",
-    "title": "A Study in Bloom",
+    "title": "Your Friendly Neighbor",
     "category": "Personal work",
-    "description": "Color, texture, and ornamental details.",
-    "image": "assets/images/art-placeholder.svg",
+    "description": "Full body piece",
+    "image": "assets/images/Lou_secretsanta.png",
     "featured": true
   },
   {
     "id": "p4",
-    "title": "The Wanderer",
+    "title": "The Lover",
     "category": "Character portrait",
     "description": "A character portrait study.",
-    "image": "assets/images/art-placeholder.svg",
+    "image": "assets/images/Still in love.png",
     "featured": true
   }
 ]

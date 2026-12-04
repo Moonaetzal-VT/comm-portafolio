@@ -29,8 +29,8 @@ export function mountHeader(activePage = '') {
     <header class="site-header">
       <div class="nav-wrap">
         <a class="brand" href="${prefix}index.html" aria-label="Artist Portfolio — Home">
-          <img src="${prefix}assets/images/logo.svg" alt="">
-          <span>ARTIST PORTFOLIO</span>
+          <img src="${prefix}assets/images/cemp_logo.png" alt="Moonaetzal's Portfolio" width="48" height="48">
+          <span>MOONAETZAL'S PORTFOLIO</span>
         </a>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation">
           <span class="menu-label">MENU</span> <span aria-hidden="true">☰</span>
@@ -82,17 +82,17 @@ export function mountFooter() {
           <section>
             <p class="smallcaps">Find me elsewhere</p>
             <div class="footer-links">
-              <a href="#" data-placeholder-link>Instagram · add your link</a>
-              <a href="#" data-placeholder-link>Bluesky / X · add your link</a>
-              <a href="#" data-placeholder-link>Ko-fi · add your link</a>
+              <a href="https://www.instagram.com/moonaetzal/" data-placeholder-link> · Instagram · </a>
+              <a href="https://x.com/moonaetzal" data-placeholder-link> · X · </a>
+              <a href="https://vgen.co/Moonaetzal" data-placeholder-link> · VGEN · </a>
             </div>
-            <p class="footer-hint">Replace these sample links with your real profiles.</p>
+            
           </section>
         </div>
         <div class="footer-bottom">
-          <span>© <span data-current-year></span> Artist Portfolio</span>
+          <span>© <span data-current-year></span> Moonaetzal</span>
           <a href="${prefix}tos/index.html">Terms of Service</a>
-          <span>Made with care · All artwork placeholders are replaceable</span>
+          <span> · Made with care · </span>
         </div>
       </div>
     </footer>`;

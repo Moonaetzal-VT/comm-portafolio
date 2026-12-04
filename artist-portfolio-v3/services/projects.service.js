@@ -1,1 +1,1 @@
-import {getJson} from './api.js';export const ProjectsService={getAll:()=>getJson('projects.json'),async getFeatured(){return (await this.getAll()).filter(p=>p.featured);}};
+import { getJson } from './api.js'; export const ProjectsService = { getAll: () => getJson('projects.json'), async getFeatured() { return (await this.getAll()).filter(p => p.featured); } };
